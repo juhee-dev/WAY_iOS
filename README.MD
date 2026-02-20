@@ -1,13 +1,13 @@
-# 👤 개인 기여 README - [iOS] WAY (Where Are You)
+# 👤 개인 기여 README - [iOS] 지금어디
 
 > 팀 공통 README에 추가한 개인 기여 섹션입니다.
 
 ## 🙋 담당 파트
 
-**팀 구성:** iOS 2 · AOS 2 · Backend 2 · 기획 1 · 디자인 1 (총 8인)  
-**역할:** iOS Developer
-**기간:** 2024.06 ~ 2025.02 (약 8개월)
-**주요 기술:** SwiftUI, MVVM, Alamofire, FCM
+**팀 구성:** iOS 2 · AOS 2 · Backend 2 · 기획 1 · 디자인 1 (총 8인)  <br>
+**역할:** iOS Developer <br> 
+**기간:** 2024.06 ~ 2025.02 (약 8개월) <br>
+**주요 기술:** SwiftUI, MVVM, Alamofire, FCM <br>
 
 <br>
 
@@ -27,15 +27,11 @@
 
 ## 🔧 기술적 의사결정
 
-### 1. 네트워크 레이어: Moya → Alamofire 직접 구현
-초기에는 Moya를 사용했으나, 팀 내 추상화 레벨에 대한 이해 부족과 커스터마이징의 어려움으로 인해 **Alamofire 기반의 네트워크 레이어를 직접 설계**하는 방향으로 전환했습니다.  
-Router 패턴으로 엔드포인트를 관리하고, 공통 에러 핸들링 및 토큰 갱신 인터셉터를 직접 구현하여 **재사용성과 유지보수성**을 확보했습니다.
-
-### 2. 지도 SDK: 카카오맵 선택
+### 1. 지도 SDK: 카카오맵 선택
 Google Maps, Naver Maps, Kakao Maps 중 **국내 POI 데이터의 정확도**와 **커스텀 마커 지원 수준**을 비교한 결과 카카오맵 SDK를 채택했습니다.  
 장소 검색 기능은 네이버 지도 API와 혼용하여 각 API의 강점을 활용했습니다.
 
-### 3. 클린 아키텍처 도입 (API Response → App Domain 분리)
+### 2. 클린 아키텍처 도입 (API Response → App Domain 분리)
 서버 응답 모델을 뷰에서 직접 사용할 경우 서버 스펙 변경 시 전체 코드에 영향을 주는 문제가 발생했습니다.  
 이를 해결하기 위해 **DTO → Domain Model 변환 레이어**를 분리하여 서버와 UI 계층 간 의존성을 낮췄습니다.
 
@@ -203,7 +199,7 @@ FCM 수신 시 로컬에서 읽지 않은 알림 카운트를 즉시 업데이�
 
 ### 잘한 점
 - 단순 화면 구현에 그치지 않고 **클린 아키텍처를 직접 고민하고 적용**하며 유지보수성을 개선했습니다.
-- 15건의 트러블슈팅을 문서화하여 팀 내 지식 공유와 개인 성장에 활용했습니다.
+- 11건의 트러블슈팅을 문서화하여 팀 내 지식 공유와 개인 성장에 활용했습니다.
 - 실제 사용자 트래픽을 받으며 이론이 아닌 **실전 환경에서의 문제 해결 경험**을 쌓았습니다.
 
 ### 아쉬운 점 & 개선 계획
@@ -234,7 +230,7 @@ FCM 수신 시 로컬에서 읽지 않은 알림 카운트를 즉시 업데이�
 
 ### ✔ Frond-end
 <div>
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=Swift&logoColor=white)
+<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=Swift&logoColor=white"/> <!-- Swift -->
 <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=Android&logoColor=white"/> <!-- Android -->
 </div>
 
