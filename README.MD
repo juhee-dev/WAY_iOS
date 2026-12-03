@@ -6,7 +6,7 @@
 
 **팀 구성:** iOS 2 · AOS 2 · Backend 2 · 기획 1 · 디자인 1 (총 8인)  <br>
 **역할:** iOS Developer <br> 
-**기간:** 2024.06 ~ 2025.02 (약 8개월) <br>
+**기간:** 2024.08 ~ 2025.06 (약 11개월) <br>
 **주요 기술:** SwiftUI, MVVM, Alamofire, FCM <br>
 
 <br>
